@@ -1,0 +1,2 @@
+Simply download the current release and extract the folder, once you do so, copy and paste these folders into your mod folder.
+![image](https://github.com/NotSoDevy/Unique-Countdown-Sounds-LUA/assets/88743585/32767269-6e59-49ae-b763-beaaa9e5aa60)
